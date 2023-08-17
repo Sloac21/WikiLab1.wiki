@@ -146,7 +146,41 @@ De manera similar, finalizada dicha configuracion se puede dar paso a la configu
  
 
 
-### 3.4 Verificación General
+### 3.3 Verificación General
+
+#### 3.3.1 Verificacion routers y Switches
+
+Para comprobar que la configuración de los routers y switches fuera correcta se utilizo la Command line Interface. Para verificar la correcta configuración de los routers se utilizo el comando "show running-config" y comparar con la tabla de subneteo para verificar su correcta asignación de información.
+
+#### 3.3.2 Verificación DHCP
+
+Para comprobar el correcto funcionamiento del protocolo DHCP, se revisó meticulosamente que aquellos dispositivos que debían tener su información de direccionamiento dada por este protocolo lo tuvieran y que esta tuviera sentido. Es decir que tuviera asignada la dirección IP de manera correcta y perteneciese a la VLan si es que pertenecía a alguna de ellas. Que las puertas de enlace fuera la indicada, al igual, que la mascara de subred entre otra información de direccionamiento.
+
+#### 3.3.3 Verificación asignación Vlans
+
+Para verificar la correcta asignación de las Vlans se utilizó el comando "show vlans brief" en los switches y se comparó la asignación de los puertos a cada vlan con la tabla de asignaciones otorgada en el documento guía. Además, se comprobó su correcta asignación en el servidor DHCP en el apartado de servicios para que así cada uno de los dispositivos terminales que se encontrasen en cada una de las vlans tuvieran una información de direccionamiento correcta y acorde con la vlan a la que pertenecen.
+
+
+
+#### 3.3.4 Verificación Conectividad Vlans
+
+Con el fin de verificar la conectividad entre mismas vlans se utilizo el comando "ping" en el apartado de Desktop y command line. Con el fin de realizar un ping entre dos PC's pertenecientes a la misma Vlan.
+
+Por el contrario, para comprobar la conectividad entre diferentes Vlans se utilizo el comando "ping" en el apartado de Desktop y command line. Con el fin de realizar un ping entre dos PC's pertenecientes a diferentes Vlans.
+
+#### 3.3.5 Verificación servidores WEB Y DNS
+
+Para comprobar el correcto funcionamiento de los servidores web y DNS es intentar ingresar a la pagina web (mcs.net) desde alguno de los pc. Si se logra acceder de manera correcta se puede concluir el correcto funcionamiento de ambos servidores.
+
+
+#### 3.3.6 Verificación acceso a pagina WEB
+
+Con el fin de verificar que todos los host pueden acceder a la pagina WEB se debe de acceder a web browser y buscar la página web mcs.net y verificar que se abra de manera correcta.
+
+#### 3.3.7 Verificacion Multilayer Switch
+
+#### 3.3.8 Verificacion Protocolos
+
 
 
  
