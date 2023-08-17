@@ -81,20 +81,53 @@ Adicionalmente, el grupo encontro pertinente desarrollar una tabla adicional ind
 
 ### 3.1 Configuracion Basica
 
-Para comenzar con la configuración básica de los dispositivos de la topología, el primer paso es configurar la información de direccionamiento de los switches, routers, servidores, multilayers y hosts a partir de la tabla de direccionamiento obtenida al realizar el subneteo (ver 2.3). Esta Configuracion Basica involucró asignar direcciones IP, máscaras de subred y puertos de enlace a los dispositivos. Como se indicó previamente, algunos dispositivos reciben esta información automáticamente a través del protocolo DHCP, mientras que otros requieren una configuración manual.
+Para comenzar con la configuración básica de los dispositivos de la topología, el primer paso es configurar la información de direccionamiento de los switches, routers, servidores, multilayer switch y hosts a partir de la tabla de direccionamiento obtenida al realizar el subneteo (ver 2.3). Esta Configuracion Basica involucró asignar direcciones IP, máscaras de subred y puertos de enlace a los dispositivos. Como se indicó previamente, algunos dispositivos reciben esta información automáticamente a través del protocolo DHCP, mientras que otros requieren una configuración manual.
+
+![Imagen ]()
+> Imagen - Confirguracion Basica.
 
 #### 3.1.1 Configuración básica switches y routers
 
 Para llevar a cabo la configuración inicial de los switches, se accedió al apartado de "Command Line" y se introdujeron las instrucciones correspondientes para asignar un nombre, establecer la contraseña de modo privilegiado, configurar los accesos a la consola y vty, así como definir el mensaje del día. Las instrucciones específicas se encuentran detalladas en el material de estudio proporcionado por el profesor [2]. El procedimiento para los routers es idéntico al de los switches.
 
+![Imagen ]()
+> Imagen - Confirguracion Basica Switches.
+
 #### 3.1.2 Configuración Hosts
+
+En ambas Intranets (BOG Y MAD) se configuraron servidores con el protocolo DHCP el cual permite que la confirguracion de los host sea casi inmediata. Por un lado, la configuracion de los PC's es sensilla, ya que solo se deve de seleccionar la opcion de DHCP en "Config, logrando asi que el servidor haga su trtabajo y se le asigne la informacion de direccionamiento de manera automatica e inmediata. Por el lado de las impresoras, el proceso es muy similar al de los PC's, sin enbargo, en este caso se debe de entrar al apartado de "Interface" y activar la opcion de DHCP. Para los telefonos...
+
+![Imagen ]()
+> Imagen - Confirguracion Basica hosts.
+
 
 #### 3.1.3 Configuración Servidores
 
+Para aquellos dispositivos que  se les fue asignada de manera manual la informacion de direccionamiento, se hizo uso de la tabla de subneteo para asignarle la informacion de cada uno de los dispositivos. Esto entrando al el apartado de "Config" y poniendo de manera manual la infromacion teniendo en cuenta la tabla de subneteo en todo momento.
 
-### 3.2 Configuracion Avanzada
+![Imagen ]()
+> Imagen - Confirguracion Basica servidores
+
+Con el fin se verificar la información puesta por DHCP se encontrara asignada de manera correcta, se verifico meticulosamante que se hubieran configuirado la IP, máscara de subred, puerta de enlace de los dispositivos configurados de esta menera.
+
+![Imagen ]()
+> Imagen -  Asignacion IP mascara de subred y puerta de enlace.
+
+#### 3.1.4 Configuración basica multilayer Switch
+
+.......
 
 
+### 3.2 Configuracion Avanzada y creacion de Vlans
+
+#### 3.2.1 Configuración Avanzada Servidores DHCP
+
+Lograda la configuracion basica de los servidores DHCP, se debe de proceder a activar los servicios DHCP en la puerta de enlace respectiva de cada una de las Intranets. Este proceso se hace a traves de el apartado de services, donde a su vez, se deveran de añadir las Vlans respectivas de cada una de las redes. Siendo en "Intranet BOG" 
+
+Una vez realizada la configuración básica del servidor DHCP se debe de acceder al apartado de "services" del mismo y activar los servicios de DHCP en el puerto deseado. Al realizar esta activación se deberá de añadir cada una de las Vlans de la red "Campus" en este apartado. Cada una de ellas deberá ser agregada con la siguiente información: puerta de enlace, DNS server, primera IP, mascara de sub red y numero de usuarios. Una vez asignada esta información de direccionamiento se deberá agregar cada una de las Vlans con el mismos proceso hasta completar las 4 necesarias (VLAN: 20, 35, 40 y 55).
+
+![Imagen ]()
+> Imagen - Creacion y asignacion de Vlans Servidores
 
 
 ### 3.4 Verificación General 
