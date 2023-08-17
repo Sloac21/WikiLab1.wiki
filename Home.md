@@ -81,7 +81,11 @@ Adicionalmente, el grupo encontro pertinente desarrollar una tabla adicional ind
 
 ### 3.1 Configuracion Basica
 
+Para comenzar con la configuración básica de los dispositivos de la topología, el primer paso es configurar la información de direccionamiento de los switches, routers, servidores, multilayers y hosts a partir de la tabla de direccionamiento obtenida al realizar el subneteo (ver 2.3). Esta Configuracion Basica involucró asignar direcciones IP, máscaras de subred y puertos de enlace a los dispositivos. Como se indicó previamente, algunos dispositivos reciben esta información automáticamente a través del protocolo DHCP, mientras que otros requieren una configuración manual.
+
 #### 3.1.1 Configuración básica switches y routers
+
+Para llevar a cabo la configuración inicial de los switches, se accedió al apartado de "Command Line" y se introdujeron las instrucciones correspondientes para asignar un nombre, establecer la contraseña de modo privilegiado, configurar los accesos a la consola y vty, así como definir el mensaje del día. Las instrucciones específicas se encuentran detalladas en el material de estudio proporcionado por el profesor [2]. El procedimiento para los routers es idéntico al de los switches.
 
 #### 3.1.2 Configuración Hosts
 
