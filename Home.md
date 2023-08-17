@@ -146,12 +146,20 @@ De manera similar, finalizada dicha configuracion se puede dar paso a la configu
  
 
 
-### 3.4 Verificación General 
+### 3.4 Verificación General
+
+
+ 
 
 
 ***
 ## 4. RESULTADOS Y ANÁLISIS
 
+### 4.1 Responda a cada una de las preguntas guíasdel diseño estructurado propuesto en clase y documente todo el proceso de desarrollo del esquema de direccionamiento IPv4 propuesto por su equipo y diligencie las tablas de subneteoy direccionamientode la red empresarial.
+
+### 4.2 Presenteel  análisis  y  proceso de  configuración  de  los  servicios  de  red  requeridos para  el  correcto funcionamiento de la red empresarial.
+
+### 4.3 Compareel flujo bidireccional de datos generado al acceder al Servido Webpor el puerto 80 y 443 desde los PC1 y PC6utilizando un navegador Web. Justifique su análisis utilizando capturas conel simulador y los filtros de paquetes de Cisco Packet Tracer.
 
 ***
 ## 5. Retos y Recomendaciones del grupo de trabajo
