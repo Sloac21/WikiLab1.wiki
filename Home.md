@@ -122,12 +122,28 @@ Con el fin se verificar la información puesta por DHCP se encontrara asignada d
 
 #### 3.2.1 Configuración Avanzada Servidores DHCP
 
-Lograda la configuracion basica de los servidores DHCP, se debe de proceder a activar los servicios DHCP en la puerta de enlace respectiva de cada una de las Intranets. Este proceso se hace a traves de el apartado de services, donde a su vez, se deveran de añadir las Vlans respectivas de cada una de las redes. Siendo en "Intranet BOG" 
+Lograda la configuracion basica de los servidores DHCP, se debe de proceder a activar los servicios DHCP en la puerta de enlace respectiva de cada una de las Intranets. Este proceso se hace a traves de el apartado de services, donde a su vez, se deveran de añadir las Vlans respectivas de cada una de las redes. Siendo en "Intranet BOG" 5 Vlans (VLAN: Voip, Guest, internal, server y serverpool) y en "Intranet MAD" otras 5 Vlans (VLAN: Voip, Guest, internal, server y serverpool). Cada una de ellas debia de tener: puerta de enlace, DNS server, primera IP, mascara de sub red y numero de usuarios.
 
-Una vez realizada la configuración básica del servidor DHCP se debe de acceder al apartado de "services" del mismo y activar los servicios de DHCP en el puerto deseado. Al realizar esta activación se deberá de añadir cada una de las Vlans de la red "Campus" en este apartado. Cada una de ellas deberá ser agregada con la siguiente información: puerta de enlace, DNS server, primera IP, mascara de sub red y numero de usuarios. Una vez asignada esta información de direccionamiento se deberá agregar cada una de las Vlans con el mismos proceso hasta completar las 4 necesarias (VLAN: 20, 35, 40 y 55).
 
 ![Imagen ]()
 > Imagen - Creacion y asignacion de Vlans Servidores
+
+#### 3.2.2 Configuración Avanzada Lan servidores
+
+Una vez se halla acabado la configuracion basica de ambos servidores, se deve de activar los servicios de HTTP en el servidor Web. Accediendo al apartado de servicios del mismo y activando dichos servicios, pero tambien, desactivando los servicios de HTTPS. Hecho esta activacion se podr aproceder a añadir los archivos nesesarios para la observacion e utilizacion de la pagina WEB creada (HTML, CSS e imágenes utilizadas).
+
+![Imagen ]()
+> Imagen - Configuracion Avanzada servidor WEB
+
+De manera similar, finalizada dicha configuracion se puede dar paso a la configurarcion en el servidor de DNS. Consistiendo en ingresar a servicios y entrar o selccionar a la opcion DNS. Donde se le dara un nombre al dominio, en este caso msj.org las cuales son las iniciales del grupo de trabajo y se le asignara o mas bien se le dara la IP del servidor Web.
+
+![Imagen ]()
+> Imagen - Configuracion Avanzada servidor DNS
+
+#### 3.2.3 Configuración Avanzada Multilayer Switch
+
+#### 3.2.4 Configuración protocolos....
+ 
 
 
 ### 3.4 Verificación General 
