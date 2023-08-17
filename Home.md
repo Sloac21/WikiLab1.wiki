@@ -59,7 +59,7 @@ Finalmente, un proceso aun más simple se siguió para el espacio dado para la r
 > Imagen 3 - Tabla de subneteo.
 
 
-#### Direccionamiento
+#### 2.3.2 Direccionamiento
 
 A partir del subneteo realizado y de tomar en cuenta la tabla de asignaciones VLANs brindada en el documento guía del proyecto[1] se construyó una tabla de direccionamiento, la cual describe la información de direccionamiento de cada uno de los Host y Switches asignada manualmente, además de los dispositivos configurados de forma dinámica utilizando el protocolo....
 
@@ -78,6 +78,18 @@ Adicionalmente, el grupo encontro pertinente desarrollar una tabla adicional ind
 ***
 
 ## 3. Configuración y Verificación.
+
+### 3.1 Configuracion Basica
+
+#### 3.1.1 Configuración básica switches y routers
+
+#### 3.1.2 Configuración Hosts
+
+#### 3.1.3 Configuración Servidores
+
+
+### 3.2 Configuracion Avanzada
+
 
 
 
