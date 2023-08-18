@@ -21,7 +21,7 @@ La segunda categoría comprende los dispositivos intermedios, que están conform
 
 En la siguiente imagen (Imagen 1) los dispositivos terminales (o hosts) se identifican con un circulo de color rojo y los intermedios con un circulo de color azul.
 
-![Image1v](https://github.com/Sloac21/ProyectoFinalRedes/blob/4203692ec1cac26965bb2a6fb1c160dc5e11ed84/Imagen1.png)
+![Image1v](image_2023-08-17_224652287.png)
 > Imagen 1 - Elementos de Red.
 
 
