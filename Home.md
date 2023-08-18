@@ -123,7 +123,11 @@ Con el fin se verificar la información puesta por DHCP se encontrara asignada d
 
 #### 3.1.4 Configuración basica multilayer Switch
 
-.......
+Para la confirguracion de este dispositivo, al ser uno nunca antes utilizado se investigo la forma de utilziarlo y confirgurarlo. Este Switch es especial ya que permite, o mejor dicho se puede comportar como un router y un switch a la vez. Su configuracion basica consiste en configurarlo igual que un switch normal. Es decir configurando su informacion de direccionamiento, al igual, que en el command line agregar su nombre, contraseña vty, entre otra informacion.
+
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/3ba957153818e3dfc363739cf866f485f735ebe0/Config%20Basica%20MultiSW.png)
+> Imagen - Configuracion Basica MultilayerSwitch
+
 
 
 ### 3.2 Configuracion Avanzada y creacion de Vlans
