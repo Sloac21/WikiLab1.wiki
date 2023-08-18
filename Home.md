@@ -89,21 +89,19 @@ Adicionalmente, el grupo encontro pertinente desarrollar una tabla adicional ind
 
 Para comenzar con la configuración básica de los dispositivos de la topología, el primer paso es configurar la información de direccionamiento de los switches, routers, servidores, multilayer switch y hosts a partir de la tabla de direccionamiento obtenida al realizar el subneteo (ver 2.3). Esta Configuracion Basica involucró asignar direcciones IP, máscaras de subred y puertos de enlace a los dispositivos. Como se indicó previamente, algunos dispositivos reciben esta información automáticamente a través del protocolo DHCP, mientras que otros requieren una configuración manual.
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Router%20BOG.png)
 > Imagen - Confirguracion Basica.
 
 #### 3.1.1 Configuración básica switches y routers
 
 Para llevar a cabo la configuración inicial de los switches, se accedió al apartado de "Command Line" y se introdujeron las instrucciones correspondientes para asignar un nombre, establecer la contraseña de modo privilegiado, configurar los accesos a la consola y vty, así como definir el mensaje del día. Las instrucciones específicas se encuentran detalladas en el material de estudio proporcionado por el profesor [2]. El procedimiento para los routers es idéntico al de los switches.
 
-![Imagen ]()
-> Imagen - Confirguracion Basica Switches.
 
 #### 3.1.2 Configuración Hosts
 
 En ambas Intranets (BOG Y MAD) se configuraron servidores con el protocolo DHCP el cual permite que la confirguracion de los host sea casi inmediata. Por un lado, la configuracion de los PC's es sensilla, ya que solo se deve de seleccionar la opcion de DHCP en "Config, logrando asi que el servidor haga su trtabajo y se le asigne la informacion de direccionamiento de manera automatica e inmediata. Por el lado de las impresoras, el proceso es muy similar al de los PC's, sin enbargo, en este caso se debe de entrar al apartado de "Interface" y activar la opcion de DHCP. Para los telefonos...
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Basica%20PC1.png)
 > Imagen - Confirguracion Basica hosts.
 
 
@@ -111,12 +109,16 @@ En ambas Intranets (BOG Y MAD) se configuraron servidores con el protocolo DHCP 
 
 Para aquellos dispositivos que  se les fue asignada de manera manual la informacion de direccionamiento, se hizo uso de la tabla de subneteo para asignarle la informacion de cada uno de los dispositivos. Esto entrando al el apartado de "Config" y poniendo de manera manual la infromacion teniendo en cuenta la tabla de subneteo en todo momento.
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Basica%20Servidro%20DNS.png)
 > Imagen - Confirguracion Basica servidores
+
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Basica%20Servidro%20DHCP.png)
+> Imagen - Confirguracion Basica servidores
+
 
 Con el fin se verificar la información puesta por DHCP se encontrara asignada de manera correcta, se verifico meticulosamante que se hubieran configuirado la IP, máscara de subred, puerta de enlace de los dispositivos configurados de esta menera.
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Basica%20Servidro%20DHCP%202.png)
 > Imagen -  Asignacion IP mascara de subred y puerta de enlace.
 
 #### 3.1.4 Configuración basica multilayer Switch
@@ -131,19 +133,19 @@ Con el fin se verificar la información puesta por DHCP se encontrara asignada d
 Lograda la configuracion basica de los servidores DHCP, se debe de proceder a activar los servicios DHCP en la puerta de enlace respectiva de cada una de las Intranets. Este proceso se hace a traves de el apartado de services, donde a su vez, se deveran de añadir las Vlans respectivas de cada una de las redes. Siendo en "Intranet BOG" 5 Vlans (VLAN: Voip, Guest, internal, server y serverpool) y en "Intranet MAD" otras 5 Vlans (VLAN: Voip, Guest, internal, server y serverpool). Cada una de ellas debia de tener: puerta de enlace, DNS server, primera IP, mascara de sub red y numero de usuarios.
 
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Avanzada%20servidor%20DHCP.png)
 > Imagen - Creacion y asignacion de Vlans Servidores
 
 #### 3.2.2 Configuración Avanzada Lan servidores
 
 Una vez se halla acabado la configuracion basica de ambos servidores, se deve de activar los servicios de HTTP en el servidor Web. Accediendo al apartado de servicios del mismo y activando dichos servicios, pero tambien, desactivando los servicios de HTTPS. Hecho esta activacion se podr aproceder a añadir los archivos nesesarios para la observacion e utilizacion de la pagina WEB creada (HTML, CSS e imágenes utilizadas).
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Avanzada%20Servidor%20WEB.png)
 > Imagen - Configuracion Avanzada servidor WEB
 
 De manera similar, finalizada dicha configuracion se puede dar paso a la configurarcion en el servidor de DNS. Consistiendo en ingresar a servicios y entrar o selccionar a la opcion DNS. Donde se le dara un nombre al dominio, en este caso msj.org las cuales son las iniciales del grupo de trabajo y se le asignara o mas bien se le dara la IP del servidor Web.
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Avanzada%20servidor%20DNS.png)
 > Imagen - Configuracion Avanzada servidor DNS
 
 #### 3.2.3 Configuración Avanzada Multilayer Switch
@@ -159,10 +161,10 @@ De manera similar, finalizada dicha configuracion se puede dar paso a la configu
 Para poder comprobar la correcta configuracion de los routers y switches se utilizo la funcionalidad de Command line Interface. Donde utilziando el comando "show running-config" se puede observar la confirguracion del mismo y comparar con la tabla de subneteo su correcto funcionamiento.
 
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Avanzada%20SW3.png)
 > Imagen - Verificacion SW
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Avanzada%20Router%20BOG.png)
 > Imagen - Verificacion Router
 
 #### 3.3.2 Verificación DHCP
@@ -170,7 +172,7 @@ Para poder comprobar la correcta configuracion de los routers y switches se util
 Para comprobar el protocolo DHCP, se tuvo que revisar de manera detallada todos los dispositivos los cuales obtuvieron su infromacion de red por medio del mismo. Buscando que la infromacion proporcionada por el mismo fuera correcta y coherente con lo que se buscaba en la topologia de red. Buscando y comprobando sus IP's, que perteniecieran a las vlans correspodientes, la puerta de enlace fuera la indicada, al igual, queinformacion crucial como la mascara de red y mas informacion.
 
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Verificacion%20DHCP%20PC4.png)
 > Imagen - Verificacion DHCP
 
 #### 3.3.3 Verificación asignación Vlans
@@ -178,10 +180,10 @@ Para comprobar el protocolo DHCP, se tuvo que revisar de manera detallada todos 
 Al buscar comprobar la correcta asignacion de las Vlans es totalemnte nesesario utilizar el comando "show vlans brief" en los switches dado que al utilizarlo podemos ver todas las vlans utilizadas/ asignadas a cada uno de ellos y como fueron aprendidas. A su vez, se deve de comprobar con la tabla de direccionamiento los puertos que debia de ser utilizados por cada una de ellas. Tambien, es prudente comprobar la informacion de direccionamiento ubicada en el servidor DHCP, dado que, es este el que brinda la informacion de dichas Vlans al resto de dispositivos. Por lo que si esta informacion esta mal desdde este isntante el resto de dispositivos tendra informacion erronea.
 
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/8ede39ad1dd9d646654fc09a26efcda15a330af7/Verificacion%20VLans%20Sw7.png)
 > Imagen - Verificacion Vlans SW
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Avanzada%20servidor%20DHCP.png)
 > Imagen - Verificacion Vlans Servidor DHCP
 
 
@@ -191,12 +193,12 @@ Al buscar comprobar la correcta asignacion de las Vlans es totalemnte nesesario 
 Si se quiere verificar la conectividad de las Vlans es nesesario utilizar el comando "ping" dado que este nos permite de manera rapida y concisa revisar si existe la cumunicacion en las Vlans. En primer lugar se revisa si dicha comunicacioon se puede lograr entre dispositivos de la misma Vlan.
 
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/8ede39ad1dd9d646654fc09a26efcda15a330af7/Verificacion%20misma%20Vlan%20PC1-PC3.png)
 > Imagen - Verificacion misma Vlan
 
 Por otro lado, se uilizo el mismo proceso para comprobar la conexion entre dos dispositivos pertenecientes a otra Valan. Confirmando asi la correcta comunicacion y confirguracion de las mismas.
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/8ede39ad1dd9d646654fc09a26efcda15a330af7/Verificacion%20diferente%20Vlan%20PC5-PC6.png)
 > Imagen - Verificacion diferente Vlan
 
 #### 3.3.5 Verificación servidores WEB Y DNS
