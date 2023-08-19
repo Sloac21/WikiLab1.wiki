@@ -326,36 +326,63 @@ Además, se utiliza NAT, especialmente PAT, para traducir direcciones privadas a
 
 ### 4.3 Compare el flujo bidireccional de datos generado al acceder al Servido Web por el puerto 80 y 443 desde los PC1 y PC6 utilizando un navegador Web. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
-###4.3.1 Flujo bidireccional PC1-Pagina WEB
+Para comprobar el flujo bidireccional de datos al acceder a la pagina web de ambos Pc's es necesario utilizar la herramienta de simulación. Para que esta funcione se debe de comprobar la comunicación de cada uno de los Pc's con el servidor DNS. Una vez comprobado que si existe una comunicación entre ambas, se debera de acceder al apartado de "Web browser" y intentar acceder al dominio creado (msj.net).
+
+### 4.3.1 Flujo bidireccional PC1-Pagina WEB
+
+
+Al ser activada la herramienta de simulación e intentado ingresar al dominio se debera de poner play puediendo observar graficamente como el paquete de información se mueve a traves de la topologia, es en este momento donde se puede analizar el flujo bidireccional de los datos.
+
+En primer lugar se puede observar como el PC1 crea un DNS querry y sera enviado a servidor DNS.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/FLujo%20bidireccional%20Pc1%201.png)
 > Imagen- flujo bidireccional pc1-pagina web
 
+Este usa su default gateway(en este caso SW2) para mandar el querry y dar comienzo al flujo de datos.
+
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%202.png)
 > Imagen- flujo bidireccional pc1-pagina web
+
+El querry se mueve a traves de los Sw para poder llegar al Sw que le dara la salida de la red Intranet a la cual pertenece.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%203.png)
 > Imagen- flujo bidireccional pc1-pagina web
 
+El querry sale de la topologia y llega al Router_BOG donde se lee su informacion donde se saca su destino, el cual en este caso es el Sw de la "LAN de Servidores".
+
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%204.png)
 > Imagen- flujo bidireccional pc1-pagina web
+
+El querry llega al Sw que controla los servidores y lo manda al servidor DNS.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%205.png)
 > Imagen- flujo bidireccional pc1-pagina web
 
+El querry llega al servidor DNS para acceder al dominio y manda una respuesta.
+
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%206.png)
 > Imagen- flujo bidireccional pc1-pagina web
+
+La respuesta se devuelve por el mismo camino el cual tomo el querry para llegar al servidor.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%207.png)
 > Imagen- flujo bidireccional pc1-pagina web
 
+La respuesta llega al PC1 y se le da acceso al HTML.
+
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%208.png)
 > Imagen- flujo bidireccional pc1-pagina web
 
-###4.3.2 Flujo bidireccional PC6-Pagina WEB
+### 4.3.2 Flujo bidireccional PC6-Pagina WEB
+
+Al ser activada la herramienta de simulación e intentado ingresar al dominio se debera de poner play puediendo observar graficamente como el paquete de información se mueve a traves de la topologia, es en este momento donde se puede analizar el flujo bidireccional de los datos.
+
+
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%201.png)
 > Imagen- flujo bidireccional pc6-pagina web
+
+
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%202.png)
 > Imagen- flujo bidireccional pc6-pagina web
