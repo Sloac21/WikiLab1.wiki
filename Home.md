@@ -311,6 +311,17 @@ Estas con las talas de Subneteo y Direccionamiento:
 
 ### 4.2 Presente el  análisis  y  proceso de  configuración  de  los  servicios  de  red  requeridos para  el  correcto funcionamiento de la red empresarial.
 
+En el taller propuesto se establecen dos categorías de dispositivos: terminales e intermedios. Los terminales incluyen PCs, impresoras e IP Phones en las redes "Intranet BOG" y "Intranet MAD", sumando un total de 8 PCs, 4 impresoras y 4 IP Phones. Además, hay 3 servidores en las redes "LAN Servidores" e "Intranet BOG". Por otro lado, los dispositivos intermedios abarcan 6 switches (3 en "Intranet BOG", 2 en "Intranet MAD" y 1 en "LAN Servidores"), un multilayer switch en "Intranet MAD", un router conectado a "Intranet MAD" y la red WAN, y 4 routers para la conexión a Internet.
+
+ 
+
+La configuración implica asignar direcciones IP, máscaras de subred y puertos de enlace a los dispositivos mediante DHCP o configuración manual. Los servidores DHCP se configuran en las Intranets para una configuración inmediata de hosts. Los PC's y las impresoras también utilizan DHCP. Para configurar el switch especial, se investiga y se ajusta su información de direccionamiento. Luego, se activan los servicios DHCP en las puertas de enlace de las Intranets, configurando las Vlans respectivas con puertas de enlace, DNS, IP y máscara de subred.
+
+Se activan los servicios HTTP en los servidores web y se añaden archivos para su visualización. El Multilayer Switch se configura creando Vlans, asignando direcciones IP e implementando puertos troncales. Se activa el enrutamiento IP y se conecta con el router para el enrutamiento de paquetes. Los Telefonos-IP se configuran en interfaces específicas de switches. Se opta por el protocolo OSPF para enrutamiento eficiente y se configura en routers, servidores y el Multilayer Switch.
+
+Además, se utiliza NAT, especialmente PAT, para traducir direcciones privadas a públicas. Se emplea un solo IP público para múltiples hosts. La configuración PAT se realiza en el command line, permitiendo el acceso de hosts a través de interfaces específicas.
+
+
 ### 4.3 Compare el flujo bidireccional de datos generado al acceder al Servido Web por el puerto 80 y 443 desde los PC1 y PC6 utilizando un navegador Web. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
 ***
