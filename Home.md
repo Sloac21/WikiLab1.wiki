@@ -206,7 +206,7 @@ Para comprobar el protocolo DHCP, se tuvo que revisar de manera detallada todos 
 
 #### 3.3.3 Verificación asignación Vlans
 
-Al buscar comprobar la correcta asignacion de las Vlans es totalemnte nesesario utilizar el comando "show vlans brief" en los switches dado que al utilizarlo podemos ver todas las vlans utilizadas/ asignadas a cada uno de ellos y como fueron aprendidas. A su vez, se deve de comprobar con la tabla de direccionamiento los puertos que debia de ser utilizados por cada una de ellas. Tambien, es prudente comprobar la informacion de direccionamiento ubicada en el servidor DHCP, dado que, es este el que brinda la informacion de dichas Vlans al resto de dispositivos. Por lo que si esta informacion esta mal desdde este isntante el resto de dispositivos tendra informacion erronea.
+Al buscar comprobar la correcta asignación de las Vlans es totalmente necesario utilizar el comando "show vlans brief" en los switches dado que al utilizarlo podemos ver todas las vlans utilizadas/ asignadas a cada uno de ellos y como fueron aprendidas. A su vez, se debe de comprobar con la tabla de direccionamiento los puertos que debía de ser utilizados por cada una de ellas. También, es prudente comprobar la información de direccionamiento ubicada en el servidor DHCP, dado que, es este el que brinda la información de dichas Vlans al resto de dispositivos. Por lo que si esta información está mal desde este instante, el resto de dispositivos tendrá información errónea.
 
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/8ede39ad1dd9d646654fc09a26efcda15a330af7/Verificacion%20VLans%20Sw7.png)
@@ -219,37 +219,37 @@ Al buscar comprobar la correcta asignacion de las Vlans es totalemnte nesesario 
 
 #### 3.3.4 Verificación Conectividad Vlans
 
-Si se quiere verificar la conectividad de las Vlans es nesesario utilizar el comando "ping" dado que este nos permite de manera rapida y concisa revisar si existe la cumunicacion en las Vlans. En primer lugar se revisa si dicha comunicacioon se puede lograr entre dispositivos de la misma Vlan.
+Si se quiere verificar la conectividad de las Vlans es necesario utilizar el comando "ping" dado que este nos permite de manera rápida y concisa revisar si existe la comunicación en las Vlans. En primer lugar, se revisa si dicha comunicación se puede lograr entre dispositivos de la misma Vlan.
 
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/8ede39ad1dd9d646654fc09a26efcda15a330af7/Verificacion%20misma%20Vlan%20PC1-PC3.png)
 > Imagen - Verificacion misma Vlan
 
-Por otro lado, se uilizo el mismo proceso para comprobar la conexion entre dos dispositivos pertenecientes a otra Valan. Confirmando asi la correcta comunicacion y confirguracion de las mismas.
+Por otro lado, se utilizó el mismo proceso para comprobar la conexión entre dos dispositivos pertenecientes a otra Vlan. Confirmando así la correcta comunicación y configuración de las mismas.
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/8ede39ad1dd9d646654fc09a26efcda15a330af7/Verificacion%20diferente%20Vlan%20PC5-PC6.png)
 > Imagen - Verificacion diferente Vlan
 
 #### 3.3.5 Verificación servidores WEB Y DNS
 
-Para comprobar el funcionamiento de los servidores pertenecientes a la red "Lan de Servidores" se debe de ingresar a la pagina web (mcs.net) desde alguno de los Pc. Esto de deve de hacer en el apartado de desktop--> Web Browser. si se puede visualizar la pagina se puede cuncluir si correcto funcionamiento.
+Para comprobar el funcionamiento de los servidores pertenecientes a la red "Lan de Servidores" se debe de ingresar a la página web (mcs.net) desde alguno de los PC. Esto de debe de hacer en el apartado de desktop--> Web Browser. Si se puede visualizar la página se puede concluir si correcto funcionamiento.
 
 
 ![Imagen ]()
 > Imagen - Verificacion servidores web y DNS
 
 
-#### 3.3.6 Verificación acceso a pagina WEB
+#### 3.3.6 Verificación acceso a página WEB
 
-Con el fin de verificar que todos los host pueden acceder a la pagina WEB se debe de acceder a web browser y buscar la página web mcs.net y verificar que se abra de manera correcta.
+Con el fin de verificar que todos los hosts pueden acceder a la página WEB se debe de acceder a web browser y buscar la página web mcs.net y verificar que se abra de manera correcta.
 
 ![Imagen ]()
 > Imagen - Verificacion Pagina web desde PC
 
 
-#### 3.3.7 Verificacion Multilayer Switch
+#### 3.3.7 Verificación Multilayer Switch
 
-Para verificar el correcta configuracion del MultiSW se deve de revisar meticulosanmente las vlans asignadas y los puertos troncales. Con esto se puede verficar que esta realizando su trabajo de manera correcta y no dando informacion erronea.
+Para verificar la correcta configuración del MultiSW se debe de revisar meticulosamente las vlans asignadas y los puertos troncales. Con esto se puede verificar que está realizando su trabajo de manera correcta y no dando información errónea.
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/d4ade0d2b87943942a87014f29d2cd249571feef/Verificacion%20MultiSW.png)
 > Imagen - Verificacion Multilayer Switch Puertos troncales
@@ -257,18 +257,18 @@ Para verificar el correcta configuracion del MultiSW se deve de revisar meticulo
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/d4ade0d2b87943942a87014f29d2cd249571feef/Verificacion%20MultiSW%202.png)
 > Imagen - Verificacion Multilayer Switch Vlans
 
-#### 3.3.8 Verificacion Protocolos
+#### 3.3.8 Verificación Protocolos
 
-##### 3.3.8.1 Verificacion OSPF
+##### 3.3.8.1 Verificación OSPF
 
-Para verificar que se configuro de manera correcta el protocolo se devera utilizar el command line y por medio del comando "show running-config" y revisar la correcta asignacion de las redes.
+Para verificar que se configuró de manera correcta el protocolo se deberá utilizar el command line y por medio del comando "show running-config" y revisar la correcta asignación de las redes.
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/1b8e236a435f440060937b7e79e31413f2a2a23e/Verificacion%20OSPF.png)
 > Imagen - Verificacion OSPF
 
-##### 3.3.8.1 Verificacion NAT
+##### 3.3.8.1 Verificación NAT
 
-Para verificar que se configuro de manera correcta el protocolo se devera utilizar el command line y por medio del comando  "show ip nat translations" para revisar las traducciones y cambios que han habido en la red
+Para verificar que se configuró de manera correcta el protocolo se deberá utilizar el command line y por medio del comando  "show ip nat translations" para revisar las traducciones y cambios que han habido en la red
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/2b9c5bb18ebf0e6389af86935c7432997ab30c1a/Verificacion%20NAT.jpg)
 > Imagen - Verificacion NAT
@@ -280,11 +280,11 @@ Para verificar que se configuro de manera correcta el protocolo se devera utiliz
 ***
 ## 4. RESULTADOS Y ANÁLISIS
 
-### 4.1 Responda a cada una de las preguntas guíasdel diseño estructurado propuesto en clase y documente todo el proceso de desarrollo del esquema de direccionamiento IPv4 propuesto por su equipo y diligencie las tablas de subneteoy direccionamientode la red empresarial.
+### 4.1 Responda a cada una de las preguntas, guías del diseño estructurado propuesto en clase y documente todo el proceso de desarrollo del esquema de direccionamiento IPv4 propuesto por su equipo y diligencie las tablas de subneteo y direccionamiento de la red empresarial.
 
-### 4.2 Presenteel  análisis  y  proceso de  configuración  de  los  servicios  de  red  requeridos para  el  correcto funcionamiento de la red empresarial.
+### 4.2 Presente el  análisis  y  proceso de  configuración  de  los  servicios  de  red  requeridos para  el  correcto funcionamiento de la red empresarial.
 
-### 4.3 Compareel flujo bidireccional de datos generado al acceder al Servido Webpor el puerto 80 y 443 desde los PC1 y PC6utilizando un navegador Web. Justifique su análisis utilizando capturas conel simulador y los filtros de paquetes de Cisco Packet Tracer.
+### 4.3 Compare el flujo bidireccional de datos generado al acceder al Servido Web por el puerto 80 y 443 desde los PC1 y PC6 utilizando un navegador Web. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
 ***
 ## 5. Retos y Recomendaciones del grupo de trabajo
