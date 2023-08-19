@@ -61,8 +61,8 @@ Terminado el Subneteo de las redes Intranet, se realizó el proceso para el dire
 Toda esta información, de los cuatro procesos realizados se encuentra organizada e ilustrada en la Tabla de Subneteo (Imagen 3), construida a partir de los procesos mencionados anteriormente.
 
 
-![Imagen 3](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Subneteo.png)
-> Imagen 3 - Tabla de subneteo.
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Subneteo.png)
+> Imagen - Tabla de subneteo.
 
 
 #### 2.3.2 Direccionamiento
