@@ -294,6 +294,20 @@ Vale la pena destacar las razones detrás de esta elección de configuración. L
 
 Esta es la razón por la que protocolos como DHCP son valiosos y eficientes, ya que asignan automáticamente la información de direccionamiento a los nuevos hosts que se conectan a la red, permitiendo su uso casi de inmediato. En contraste, la configuración estática se aplica a dispositivos intermedios como routers, switches e incluso servidores. Estos elementos se configuran comúnmente manualmente, debido a que su información suele ser constante y estática. 
 
+Estas con las talas de Subneteo y Direccionamiento:
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Subneteo.png)
+> Imagen - Tabla de subneteo.
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Direccionamiento.png)
+> Imagen - Direccionamiento Intranet
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Direccionamiento%201.png)
+> Imagen - Direccionamiento
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Direccionamiento%202.png)
+> Imagen- Direccionamiento Internet
+
 
 ### 4.2 Presente el  análisis  y  proceso de  configuración  de  los  servicios  de  red  requeridos para  el  correcto funcionamiento de la red empresarial.
 
