@@ -240,7 +240,6 @@ Por otro lado, se utilizó el mismo proceso para comprobar la conexión entre do
 
 Para comprobar el funcionamiento de los servidores pertenecientes a la red "Lan de Servidores" se debe de ingresar a la página web (mcs.net) desde alguno de los PC. Esto de debe de hacer en el apartado de desktop--> Web Browser. Si se puede visualizar la página se puede concluir si correcto funcionamiento.
 
-
 ![Imagen ]()
 > Imagen - Verificacion servidores web y DNS
 
