@@ -169,7 +169,11 @@ Para este laboratorio fue pertinente configurar un protocolo, el cual fuera capa
 
 Este protocolo se configuro en los routers, servidores y en el multilayer Switch. Su configuracion consiste en entrar al command line de cada uno de ellos y ingresar al nivel (config#) y utilziar los siguientes comandos: router OSPF 1 donde deve de ingresar al siguinete apartado (config-router) si se estuviera configurando en el router. una vgez ingresado se deven de agregar los direcciones de los dispositivos conectados directamente al dispositivo que se esta configurando. Por ejemplo, si se tuvier ana topologia con 3 routers conectados entre si, se devera de agregar la direccion de los dos que se encuentran conectados. Utilziando el comando "network" seguido por la direccion Ip de uno de los dispositivos(imaginemos que se esta configurando el router1, se deve de agregar la direccion del R2 y R3), a su vez se deve de poner la mascara de subred de la red agregada, sin embargo, esta sen devera de escribir de forma volteada. Esto es mayor mente conocido como WILD CARD donde si la mascara de subred es 255.255.255.0 se devera de escribir de la siguiente manera 0.255.255.255. y para acabar el comando se deve de agregar "area 0". Se devera de ver de la siguiente manera: "network 191.90.1.18 0.255.255.255 area 0" este proceso se devera de realizar para todas las redes y en los dispositivos seleccionados.
 
- 
+##### 3.2.4.2 Configuración Protocolo NAT
+
+Otro protocolo que se volvio pertinente utilizar en el laboratorio, fue uno que permitiera la traduccion de la informacion de direccionamiento de privada a publica. Esto dado que en las intranets dicha informacion es privada, sin embargo si se desea ingresar a un servidor, o pagina web, es completamente nesesario tener o ingresar con una direccion publica. Si no, no se podra acceder a dichas paginas o dispositivos que se desean alcanzar. El protocolo que se utilizo fue el NAT, no obstante, se utilizo uno Dinamico en especial uno conocido como PAT. Se selecciono este protocolo dado que en el documento brindado por el docente, todas los espacios de red brindados, en especial los de las Intranets eran espacios privados, no se dieron espacios publicos. A su vez, no se expecifico cual protocolo utilziar para esta traduccion, por lo cual, en la investigacion del equipo el protocolo qeu mas se adaptaba a nuestra problematica fue el PAT.
+
+
 
 
 ### 3.3 Verificación General
@@ -238,9 +242,13 @@ Con el fin de verificar que todos los host pueden acceder a la pagina WEB se deb
 
 #### 3.3.7 Verificacion Multilayer Switch
 
-![Imagen ]()
-> Imagen - Verificacion Multilayer Switch
+Para verificar el correcta configuracion del MultiSW se deve de revisar meticulosanmente las vlans asignadas y los puertos troncales. Con esto se puede verficar que esta realizando su trabajo de manera correcta y no dando informacion erronea.
 
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/d4ade0d2b87943942a87014f29d2cd249571feef/Verificacion%20MultiSW.png)
+> Imagen - Verificacion Multilayer Switch Puertos troncales
+
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/d4ade0d2b87943942a87014f29d2cd249571feef/Verificacion%20MultiSW%202.png)
+> Imagen - Verificacion Multilayer Switch Vlans
 
 #### 3.3.8 Verificacion Protocolos
 
@@ -250,6 +258,13 @@ Para verificar que se configuro de manera correcta el protocolo se devera utiliz
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/1b8e236a435f440060937b7e79e31413f2a2a23e/Verificacion%20OSPF.png)
 > Imagen - Verificacion OSPF
+
+##### 3.3.8.1 Verificacion NAT
+
+Para verificar que se configuro de manera correcta el protocolo se devera utilizar el command line y por medio del comando  "show ip nat translations" para revisar las traducciones y cambios que han habido en la red
+
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/2b9c5bb18ebf0e6389af86935c7432997ab30c1a/Verificacion%20NAT.jpg)
+> Imagen - Verificacion NAT
 
 
 
