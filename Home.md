@@ -286,6 +286,15 @@ Para verificar que se configuró de manera correcta el protocolo se deberá util
 
 ### 4.1 Responda a cada una de las preguntas, guías del diseño estructurado propuesto en clase y documente todo el proceso de desarrollo del esquema de direccionamiento IPv4 propuesto por su equipo y diligencie las tablas de subneteo y direccionamiento de la red empresarial.
 
+El equipo optó por crear una tabla de direccionamiento con el fin de consolidar los detalles de dispositivos, VLAN y redes. Esta medida garantizaba disponer de un recurso accesible para consultar la información en caso de problemas durante la configuración y evaluación del proyecto.
+
+En nuestra configuración topológica, empleamos espacios de red con diferentes características: estáticos y variables. Los primeros se configuraron manualmente, mientras que los segundos se definieron mediante el protocolo DHCP. La tabla de direccionamiento se enfocó en los dispositivos configurados vía DHCP, para distinguir entre los que se configuraron de forma manual y aquellos que recibieron su configuración de manera "automática".
+
+Vale la pena destacar las razones detrás de esta elección de configuración. La asignación dinámica o variable tiene sentido para los dispositivos terminales que estan en la red. En un entorno como el que estamos implementando, es improbable que la cantidad de hosts sea tan limitada como en nuestra topología. En una red intranet típica, podría haber miles de hosts, lo cual hace que la configuración manual resulte inviable en esos casos. Además, estos dispositivos tienden a cambiar, aumentar y desaparecer con el tiempo por lo cual configurar cada host manualmente sería ineficaz y poco eficiente.
+
+Esta es la razón por la que protocolos como DHCP son valiosos y eficientes, ya que asignan automáticamente la información de direccionamiento a los nuevos hosts que se conectan a la red, permitiendo su uso casi de inmediato. En contraste, la configuración estática se aplica a dispositivos intermedios como routers, switches e incluso servidores. Estos elementos se configuran comúnmente manualmente, debido a que su información suele ser constante y estática. 
+
+
 ### 4.2 Presente el  análisis  y  proceso de  configuración  de  los  servicios  de  red  requeridos para  el  correcto funcionamiento de la red empresarial.
 
 ### 4.3 Compare el flujo bidireccional de datos generado al acceder al Servido Web por el puerto 80 y 443 desde los PC1 y PC6 utilizando un navegador Web. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
