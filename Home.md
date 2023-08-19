@@ -154,7 +154,21 @@ De manera similar, finalizada dicha configuracion se puede dar paso a la configu
 
 #### 3.2.3 Configuración Avanzada Multilayer Switch
 
-#### 3.2.4 Configuración protocolos....
+Para completar la cinfiguracion del Multilayer Switch, se deven de realizar diferetes pasos. El primero es creando las Vlans diractamente en el. Esto se logra por medio de la comand line y los siguientes comandos: Config terminal, todos los nombres de la vlan e.j Vlan 40, luego de ser agregados toca agregar su informacion de direccionamiento por medio de int "nombre de la Vlan", Ip add "Ip que se desea asignar a la Vlan" y asi para cada una de las vlans. Una vez acabado este proceso se devera de asignar los puertos troncales, es decir los puertos Gigabit. Esto se logra por medio de los siguientes comandos: int range gig1/0/1-3(utilizando este comando se pueden configurar los 3 puertos a la vez), luego por medio del comando "switchport trunk encapsulation dotlq, al igual que activar el modo de switch con sw mode trunk. Ademas de esta configuracion se le deve de activar el Ip routing por medio del comando "Ip routing", al igual, que activar la interfaz conectada al router para que este sea el encargado de enrutar los paquetes.
+
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/13980b916a6c7244dcd9a52e38f02a7123a7a353/Config%20Avanzada%20MultiSW.png)
+> Imagen - Configuracion Avanzada servidor DNS
+
+
+
+#### 3.2.4 Configuración protocolos
+
+##### 3.2.4.1 Configuración Protocolo OSPF
+
+Para este laboratorio fue pertinente configurar un protocolo, el cual fuera capaz de calcular la ruta mas corta y eficiente. Esto se deve a que en la topologia dada existen varios caminos para llegar a el destino o dispositivo deseado. Por lo que, el grupo de trabajo, con el fin de optiomizar y mejorar la eficiencia del laboratorio utilzo el protocolo OSPF; siendo este "Open shortest path firts". Se selecciono este protocolo por su eficiencia, su estabilidad ya que es utilziado en redes de gran escala, su rapido funcionamiento y/o convergencia y no menos importante su capacidad de adaptabilidad a cambios en la topologia.
+
+Este protocolo se configuro en los routers, servidores y en el multilayer Switch. Su configuracion consiste en entrar al command line de cada uno de ellos y ingresar al nivel (config#) y utilziar los siguientes comandos: router OSPF 1 donde deve de ingresar al siguinete apartado (config-router) si se estuviera configurando en el router. una vgez ingresado se deven de agregar los direcciones de los dispositivos conectados directamente al dispositivo que se esta configurando. Por ejemplo, si se tuvier ana topologia con 3 routers conectados entre si, se devera de agregar la direccion de los dos que se encuentran conectados. Utilziando el comando "network" seguido por la direccion Ip de uno de los dispositivos(imaginemos que se esta configurando el router1, se deve de agregar la direccion del R2 y R3), a su vez se deve de poner la mascara de subred de la red agregada, sin embargo, esta sen devera de escribir de forma volteada. Esto es mayor mente conocido como WILD CARD donde si la mascara de subred es 255.255.255.0 se devera de escribir de la siguiente manera 0.255.255.255. y para acabar el comando se deve de agregar "area 0". Se devera de ver de la siguiente manera: "network 191.90.1.18 0.255.255.255 area 0" este proceso se devera de realizar para todas las redes y en los dispositivos seleccionados.
+
  
 
 
@@ -230,8 +244,13 @@ Con el fin de verificar que todos los host pueden acceder a la pagina WEB se deb
 
 #### 3.3.8 Verificacion Protocolos
 
-![Imagen ]()
-> Imagen - Verificacion Protocolos
+##### 3.3.8.1 Verificacion OSPF
+
+Para verificar que se configuro de manera correcta el protocolo se devera utilizar el command line y por medio del comando "show running-config" y revisar la correcta asignacion de las redes.
+
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/1b8e236a435f440060937b7e79e31413f2a2a23e/Verificacion%20OSPF.png)
+> Imagen - Verificacion OSPF
+
 
 
  
