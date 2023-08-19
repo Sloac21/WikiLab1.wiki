@@ -67,10 +67,17 @@ Toda esta información, de los cuatro procesos realizados se encuentra organizad
 
 #### 2.3.2 Direccionamiento
 
-A partir del subneteo realizado y de tomar en cuenta la tabla de asignaciones VLANs brindada en el documento guía del proyecto[1] se construyó una tabla de direccionamiento, la cual describe la información de direccionamiento de cada uno de los Host y Switches asignada manualmente, además de los dispositivos configurados de forma dinámica utilizando el protocolo....
+Teniendo en cuenta el subneteo realizado, se decidió como grupo de trabajo crear una tabla de direccionamiento. El objetivo era tener a mano toda la información de direccionamiento de los dispositivos, VLAN y redes. De esta manera, en caso de problemas durante la configuración y revisión del proyecto, se contaría con un lugar donde se pudiera consultar de manera fácil y sencilla toda esta información.
 
+En nuestra topología, se utilizaron espacios de red estáticos y otros variables. Los estáticos fueron configurados manualmente, mientras que los variables se establecieron a través del protocolo DHCP. La tabla de direccionamiento hace referencia a los dispositivos configurados mediante DHCP, con el propósito de identificar aquellos que fueron configurados manualmente y aquellos que obtuvieron su configuración "automáticamente".
 
-DHCP. Cabe recalcar que a pesar de que ciertos dispositivos se les asigna su información dinámicamente utilizando dicho protocolo, y se indica en la tabla con la palabra "DHCP_Campus" o "DHCP_HomeGateaway", aun así se ingresan datos como el default gateaway, mascara de subred y servidor DNS ya que a pesar de que esta información, como ya se dijo, se asigna dinámicamente los datos mencionados no varían a menos de que los dispositivos sean manualmente desconectados y cambiados de interfaz en los switches a los cuales se encuentran asignados (de esta forma cambiando a otra VLAN) y, consecuentemente, cambiando su información de mascara de subred y default gateaway. Esta tabla se ilustra en la Imagen 4.
+Es importante mencionar las razones por las cuales ciertos dispositivos se configuraron manualmente y otros de manera variable. La configuración dinámica o variable de algunos dispositivos tiene sentido al considerar los dispositivos terminales (hosts) en esta red. En una red como la que se está implementando, es poco probable que haya tan pocos hosts como los que tenemos en nuestra topología. Una red intranet podría tener miles o incluso más hosts, lo cual hace que la configuración manual sea impracticable. Además, estos dispositivos tienden a cambiar, aumentar y desaparecer con el tiempo. Configurar manualmente cada nuevo host en la red sería impráctico y poco eficiente.
+
+Es por esto que protocolos como el DHCP son importantes y eficientes, ya que asignan automáticamente la información de direccionamiento a los nuevos hosts que se conectan a la red, lo que permite utilizarlos casi de inmediato.
+
+Por otro lado, la configuración estática se aplica a dispositivos intermedios como routers, switches e incluso servidores. Estos dispositivos suelen configurarse manualmente, ya que su información tiende a ser constante y estática. Cambiar esta información con frecuencia sería innecesario y poco práctico. Tomemos como ejemplo el gateway predeterminado: muchos hosts comparten esta información, y si fuera variable, se requeriría actualizarla constantemente.
+
+Imaginemos un servidor configurado manualmente. Sabemos que podemos acceder a él a través de su dirección IP. Sin embargo, si esta dirección cambiara, perderíamos acceso al servidor. Por ejemplo, si la dirección del servidor web cambiara constantemente, tendríamos que actualizarla constantemente en el servidor DNS, lo cual sería poco eficiente y práctico.
 
 ![Image 4](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/Tabla%20direccionamiento.png)
 > Imagen 4 - Tabla de Direccionamiento.
