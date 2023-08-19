@@ -326,6 +326,58 @@ Además, se utiliza NAT, especialmente PAT, para traducir direcciones privadas a
 
 ### 4.3 Compare el flujo bidireccional de datos generado al acceder al Servido Web por el puerto 80 y 443 desde los PC1 y PC6 utilizando un navegador Web. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 
+####4.3.1 Flujo bidireccional PC1-Pagina WEB
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/FLujo%20bidireccional%20Pc1%201.png)
+> Imagen- flujo bidireccional pc1-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%202.png)
+> Imagen- flujo bidireccional pc1-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%203.png)
+> Imagen- flujo bidireccional pc1-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%204.png)
+> Imagen- flujo bidireccional pc1-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%205.png)
+> Imagen- flujo bidireccional pc1-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%206.png)
+> Imagen- flujo bidireccional pc1-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%207.png)
+> Imagen- flujo bidireccional pc1-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%208.png)
+> Imagen- flujo bidireccional pc1-pagina web
+
+####4.3.2 Flujo bidireccional PC6-Pagina WEB
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%201.png)
+> Imagen- flujo bidireccional pc6-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%202.png)
+> Imagen- flujo bidireccional pc6-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%203.png)
+> Imagen- flujo bidireccional pc6-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%204.png)
+> Imagen- flujo bidireccional pc6-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%205.png)
+> Imagen- flujo bidireccional pc6-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%206.png)
+> Imagen- flujo bidireccional pc6-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%207.png)
+> Imagen- flujo bidireccional pc6-pagina web
+
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%208.png)
+> Imagen- flujo bidireccional pc6-pagina web
+
 ***
 ## 5. Retos y Recomendaciones del grupo de trabajo
 
