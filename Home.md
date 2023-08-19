@@ -61,7 +61,7 @@ Terminado el Subneteo de las redes Intranet, se realizó el proceso para el dire
 Toda esta información, de los cuatro procesos realizados se encuentra organizada e ilustrada en la Tabla de Subneteo (Imagen 3), construida a partir de los procesos mencionados anteriormente.
 
 
-![Imagen 3](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/tabla%20subneteo.png)
+![Imagen 3](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Subneteo.png)
 > Imagen 3 - Tabla de subneteo.
 
 
@@ -79,13 +79,14 @@ Por otro lado, la configuración estática se aplica a dispositivos intermedios 
 
 Imaginemos un servidor configurado manualmente. Sabemos que podemos acceder a él a través de su dirección IP. Sin embargo, si esta dirección cambiara, perderíamos acceso al servidor. Por ejemplo, si la dirección del servidor web cambiara constantemente, tendríamos que actualizarla constantemente en el servidor DNS, lo cual sería poco eficiente y práctico.
 
-![Image 4](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/Tabla%20direccionamiento.png)
-> Imagen 4 - Tabla de Direccionamiento.
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Direccionamiento.png)
+> Imagen - Direccionamiento Intranet
 
-Adicionalmente, el grupo encontro pertinente desarrollar una tabla adicional indicando las direcciones asignadas a cada una de las interfaces y subinterfaces de los routers, ademas de indicar a que red pertenecen, disponible en la Imagen 5.
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Direccionamiento%201.png)
+> Imagen - Direccionamiento
 
-![Image 5](https://github.com/Sloac21/ProyectoFinalRedes/blob/main/reuterU-ISP.png)
-> Imagen 5 - Tabla IPs interfaces routers.
+![Imagen](https://github.com/Sloac21/WikiLab1/blob/b6c326eb256f32f6551cfa27e0ee0ba46a957e52/Direccionamiento%202.png)
+> Imagen- Direccionamiento Internet
 
  
 ***
