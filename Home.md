@@ -378,29 +378,43 @@ La respuesta llega al PC1 y se le da acceso al HTML.
 Al ser activada la herramienta de simulación e intentado ingresar al dominio se debera de poner play puediendo observar graficamente como el paquete de información se mueve a traves de la topologia, es en este momento donde se puede analizar el flujo bidireccional de los datos.
 
 
+Se crea un querry en el Pc6 para acceder al servidor DNS.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%201.png)
 > Imagen- flujo bidireccional pc6-pagina web
 
-
+El querry a traves del Sw6 llega al multilayer switch para salir de la intranet.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%202.png)
 > Imagen- flujo bidireccional pc6-pagina web
 
+El querry sale de la intranet y llega al Router2_ESP el cual cambiara la Ip del PC6 de privada a publica y le dara paso al internet.
+
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%203.png)
 > Imagen- flujo bidireccional pc6-pagina web
+
+El querry se desplaza por el internet llegando al Router_Bogota que le dara paso a la red "LAN Servidores".
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%204.png)
 > Imagen- flujo bidireccional pc6-pagina web
 
+El querry llega al servidor DNS para acceder al dominio y manda una respuesta.
+
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%205.png)
 > Imagen- flujo bidireccional pc6-pagina web
+
+La respuesta se devuelve por el mismo camino el cual tomo el querry para llegar al servidor.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%206.png)
 > Imagen- flujo bidireccional pc6-pagina web
 
+La respuesta del servidor llega al Pc6.
+
+
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%207.png)
 > Imagen- flujo bidireccional pc6-pagina web
+
+La respuesta llega al PC y se le da acceso al HTML.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%208.png)
 > Imagen- flujo bidireccional pc6-pagina web
