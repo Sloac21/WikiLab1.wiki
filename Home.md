@@ -167,6 +167,10 @@ Para completar la configuración del Multilayer Switch, se deben de realizar dif
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/13980b916a6c7244dcd9a52e38f02a7123a7a353/Config%20Avanzada%20MultiSW.png)
 > Imagen - Configuracion Avanzada servidor DNS
 
+#### 3.2.4 Configuración Avanzada IP Phones
+
+Una herramienta sumamente relevante dentro de una red empresarial son los Telefonos-IP, los cuales economisan costos mediante el uso de la red para llamadas de voz entre usuarios de la red. Para esto se realizo una configuracion avanzada que incluyo no solo la conexion de IP-Phone sino preparar todo el entorno, incluyendo switches, routers y servicios DHCP, para la utilizacion de esta herramienta. El primer paso consiste en la adecuacion de las interfaces de los switches a las que van conectadas los telefonos, mas especificamente se ejecuto el comando "switchport voice vlan40" dentro de las interfaces fa0/21-24. 
+
 
 
 #### 3.2.4 Configuración protocolos
