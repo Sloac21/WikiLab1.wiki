@@ -240,7 +240,7 @@ Por otro lado, se utilizó el mismo proceso para comprobar la conexión entre do
 
 Para comprobar el funcionamiento de los servidores pertenecientes a la red "Lan de Servidores" se debe de ingresar a la página web (mcs.net) desde alguno de los PC. Esto de debe de hacer en el apartado de desktop--> Web Browser. Si se puede visualizar la página se puede concluir si correcto funcionamiento.
 
-![Imagen ](Verificacion Web.png)
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/062b6f31e0894721169730757beaa7dd490a1220/Verificacion%20servidor%20web.png)
 > Imagen - Verificacion servidores web y DNS
 
 
@@ -248,7 +248,7 @@ Para comprobar el funcionamiento de los servidores pertenecientes a la red "Lan 
 
 Con el fin de verificar que todos los hosts pueden acceder a la página WEB se debe de acceder a web browser y buscar la página web mcs.net y verificar que se abra de manera correcta.
 
-![Imagen ]()
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/062b6f31e0894721169730757beaa7dd490a1220/Verificacion%20Web.png)
 > Imagen - Verificacion Pagina web desde PC
 
 
