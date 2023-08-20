@@ -25,26 +25,13 @@ En la siguiente imagen (Imagen 1) los dispositivos terminales (u hosts) se ident
 > Imagen 1 - Elementos de Red.
 
 
-### 2.2 Sala de Redes
 
-Una vez que la topología de la red fue organizada y categorizada, el equipo de trabajo procedió a examinar y evaluar el sistema de cableado estructurado que había sido utilizado en laboratorios previos del curso de Redes. Debido a que se había empleado este cableado durante el transcurso del curso, fue simple ensamblar y detectar las modificaciones requeridas para adaptarlo a la topología actual. En primera instancia, el cableado estructurado implicaba establecer las conexiones desde las interfaces FastEthernet de las computadoras (PC) hasta los conectores de pared Jack 3. Una vez que se completó esta etapa, se establecieron conexiones desde los módulos PunchDown 3 hacia los módulos PunchDown en el PatchPanel B. Cabe destacar que este PatchPanel se ubicaba en el Rack 1, y las conexiones se llevaron a cabo utilizando cables de cobre. Para asegurar una disposición lógica y secuencial de los módulos PunchDown y un orden coherente en el cableado, el equipo de trabajo llevó a cabo un minucioso proceso, logrando que el número de monturas de pared "n" coincidiera con el número del módulo PunchDown "m". Estos números fueron asignados de derecha a izquierda en el PatchPanel. En consecuencia, se logró que la montura número 0 se conectara con el PunchDown número 0, siguiendo esta secuencia con todas las conexiones restantes. Para concluir, se establecieron las conexiones entre los racks utilizando los PatchPanels de interconexión (1, 2, 3 y 4). En la Tabla 1 que sigue, se presenta una representación visual de las conexiones descritas previamente.
-
-![Tabla 1](https://github.com/Sloac21/WikiLab2/blob/7f627d941d85f8d9dfd2954aabe4fd760179d73b/Tabla%20distribucion%20patchpannels%20de%20interconexion.png)
-> Tabla 1 - Disposición PunchDowns de PatchPannels de Interconexión.
-
-
-Por último, pero no menos importante, se organizaron todos los cables que iban desde la sala de redes hasta la sala de cableado, como se muestra en la siguiente Imagen 2.
-
-![Image1](https://github.com/mnuP/WikiLab2/blob/main/SaladeRedesIMG.png)
-> Imagen 2 - Sala de Redes.
-
-
-### 2.3 Topología
+### 2.2 Topología
 
 Para lograr armar la topología requerida para el laboratorio, se utilizó el documento proporcionado por el profesor, así como los conocimientos adquiridos en laboratorios anteriores. Esto permitió que al momento de construir la topología, ciertos procesos se nos facilitaran, agilizando así nuestro trabajo. Durante la construcción de la topología, se identificaron ciertos elementos como las redes mencionadas anteriormente, así como ciertas similitudes de la topología con otro laboratorio.
 
 
-#### 2.3.1 Subneteo
+#### 2.2.1 Subneteo
 
 La topología desarrollada por el grupo de trabajo contaba, como se ha mencionado antes, con 4 redes. Cada una de ellas con sus respectivos dispositivos y espacios de red y/o IP's. La información de direccionamiento sería una parte crucial para el correcto funcionamiento de la topología. Dicha información podía ser administrada de manera automática o manual, dependiendo de las funcionalidades o necesidades que se tuvieran para dicho dispositivo. Para la topología, en especial las interfaces de red de los nodos terminales, requerían ser configuradas por medio del protocolo DHCP. Ahora bien, las interfaces que no pertenecerían a este grupo serían los routers y los servidores. A estos se les asignaría su información de direccionamiento de manera manual con el fin de que cumplieran sus funciones en la topología.
 
@@ -65,7 +52,7 @@ Toda esta información, de los cuatro procesos realizados, se encuentra organiza
 > Imagen - Tabla de subneteo.
 
 
-#### 2.3.2 Direccionamiento
+#### 2.2.2 Direccionamiento
 
 Teniendo en cuenta el subneteo realizado, se decidió como grupo de trabajo crear una tabla de direccionamiento. El objetivo era tener a mano toda la información de direccionamiento de los dispositivos, VLAN y redes. De esta manera, en caso de problemas durante la configuración y revisión del proyecto, se contaría con un lugar donde se pudiera consultar de manera fácil y sencilla toda esta información.
 
