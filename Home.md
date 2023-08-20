@@ -197,7 +197,7 @@ Para poder comprobar la correcta configuración de los routers y switches se uti
 
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Avanzada%20SW3.png)
-> Imagen - Verificacion SW
+> Imagen - Verificación SW
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Avanzada%20Router%20BOG.png)
 > Imagen - Verificacion Router
@@ -208,7 +208,7 @@ Para comprobar el protocolo DHCP, se tuvo que revisar de manera detallada todos 
 
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Verificacion%20DHCP%20PC4.png)
-> Imagen - Verificacion DHCP
+> Imagen - Verificación DHCP
 
 #### 3.3.3 Verificación asignación Vlans
 
@@ -216,10 +216,10 @@ Al buscar comprobar la correcta asignación de las Vlans es totalmente necesario
 
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/8ede39ad1dd9d646654fc09a26efcda15a330af7/Verificacion%20VLans%20Sw7.png)
-> Imagen - Verificacion Vlans SW
+> Imagen - Verificación Vlans SW
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/7bca25c60ef9ca1841d28a515c8e6c32ededff6d/Config%20Avanzada%20servidor%20DHCP.png)
-> Imagen - Verificacion Vlans Servidor DHCP
+> Imagen - Verificación Vlans Servidor DHCP
 
 
 
@@ -229,19 +229,19 @@ Si se quiere verificar la conectividad de las Vlans es necesario utilizar el com
 
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/8ede39ad1dd9d646654fc09a26efcda15a330af7/Verificacion%20misma%20Vlan%20PC1-PC3.png)
-> Imagen - Verificacion misma Vlan
+> Imagen - Verificación misma Vlan
 
 Por otro lado, se utilizó el mismo proceso para comprobar la conexión entre dos dispositivos pertenecientes a otra Vlan. Confirmando así la correcta comunicación y configuración de las mismas.
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/8ede39ad1dd9d646654fc09a26efcda15a330af7/Verificacion%20diferente%20Vlan%20PC5-PC6.png)
-> Imagen - Verificacion diferente Vlan
+> Imagen - Verificación diferente Vlan
 
 #### 3.3.5 Verificación servidores WEB Y DNS
 
 Para comprobar el funcionamiento de los servidores pertenecientes a la red "Lan de Servidores" se debe de ingresar a la página web (mcs.net) desde alguno de los PC. Esto de debe de hacer en el apartado de desktop--> Web Browser. Si se puede visualizar la página se puede concluir si correcto funcionamiento.
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/062b6f31e0894721169730757beaa7dd490a1220/Verificacion%20servidor%20web.png)
-> Imagen - Verificacion servidores web y DNS
+> Imagen - Verificación servidores web y DNS
 
 
 #### 3.3.6 Verificación acceso a página WEB
@@ -249,7 +249,7 @@ Para comprobar el funcionamiento de los servidores pertenecientes a la red "Lan 
 Con el fin de verificar que todos los hosts pueden acceder a la página WEB se debe de acceder a web browser y buscar la página web mcs.net y verificar que se abra de manera correcta.
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/062b6f31e0894721169730757beaa7dd490a1220/Verificacion%20Web.png)
-> Imagen - Verificacion Pagina web desde PC
+> Imagen - Verificación Pagina web desde PC
 
 
 #### 3.3.7 Verificación Multilayer Switch
@@ -257,10 +257,10 @@ Con el fin de verificar que todos los hosts pueden acceder a la página WEB se d
 Para verificar la correcta configuración del MultiSW se debe de revisar meticulosamente las vlans asignadas y los puertos troncales. Con esto se puede verificar que está realizando su trabajo de manera correcta y no dando información errónea.
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/d4ade0d2b87943942a87014f29d2cd249571feef/Verificacion%20MultiSW.png)
-> Imagen - Verificacion Multilayer Switch Puertos troncales
+> Imagen - Verificación Multilayer Switch Puertos troncales
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/d4ade0d2b87943942a87014f29d2cd249571feef/Verificacion%20MultiSW%202.png)
-> Imagen - Verificacion Multilayer Switch Vlans
+> Imagen - Verificación Multilayer Switch Vlans
 
 #### 3.3.8 Verificación Protocolos
 
@@ -269,24 +269,30 @@ Para verificar la correcta configuración del MultiSW se debe de revisar meticul
 Para verificar que se configuró de manera correcta el protocolo se deberá utilizar el command line y por medio del comando "show running-config" y revisar la correcta asignación de las redes.
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/1b8e236a435f440060937b7e79e31413f2a2a23e/Verificacion%20OSPF.png)
-> Imagen - Verificacion OSPF
+> Imagen - Verificación OSPF
+
+
+Para verificar que se configuró de manera correcta el protocolo se usa el comando "ping" desde una PC de ESP al servidor web y revisar la correcta ejecución del comando.
+
+![Imagen] (https://github.com/Sloac21/WikiLab1/blob/5bbe786b98ffe2de365c7940ea5893faa918bcb0/Verificacion%20OSPF%20Ping.png)
+> Imagen - Verificación OSPF Ping
 
 ##### 3.3.8.2 Verificación NAT
 
 Para verificar que se configuró de manera correcta el protocolo se deberá utilizar el command line y por medio del comando  "show ip nat translations" para revisar las traducciones y cambios que han habido en la red
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/2b9c5bb18ebf0e6389af86935c7432997ab30c1a/Verificacion%20NAT.jpg)
-> Imagen - Verificacion NAT
+> Imagen - Verificación NAT
 
-##### 3.3.8.1 Verificación Access List
+##### 3.3.8.3 Verificación Access List
 
 Para verificar que se configuró de manera correcta el protocolo se deberá conectar al Web Server desde 2 PCs diferentes, una Interna y una de tipo Guest para ver que en las que no tienen acceso, se mostrara Timeout y en las que si tienen acceso se podra visualizar la pagina web.
  
-![Imagen ]()
-> Imagen - Verificacion Access List ESP
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/d4182c26453dddc9653de60fb2e75e1fc4023232/Verificacion%20AC%20ESP.png)
+> Imagen - Verificación Access List ESP PC 7-8
 
-![Imagen ]()
-> Imagen - Verificacion ACCess List BOG
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/d4182c26453dddc9653de60fb2e75e1fc4023232/Verificacion%20AC%20BOG.png)
+> Imagen - Verificación ACCess List BOG PC 3-4
 
 
 
