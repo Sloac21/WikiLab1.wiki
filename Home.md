@@ -444,3 +444,13 @@ A pesar de los desafíos y obstáculos que se presentaron a lo largo del proyect
 
 [2] J. M. Aranda, "Lecture#2", DHCPv4, NAT, ACL . Slides, Chía, Colombia, Content Library.
 
+[3] Moy, J. (1998, April). RFC 2328: OSPF Version 2. IETF Datatracker. https://datatracker.ietf.org/doc/html/rfc2328#appendix-A
+
+[4] (2020). Itexamanswers.net. https://itexamanswers.net/ccna-3-v7-0-curriculum-module-6-nat-for-ipv4.html#google_vignette
+
+[5] Rodriguez, S. (2020). Protocolo de Enrutamiento OSPF Packet Tracer [YouTube Video]. In YouTube. https://www.youtube.com/watch?v=0sWL3SuF3qQ
+
+[6] JLSOFTWARE, “Dhcp y Vlans Ipv4 en Switch multicapa | 2021 Cisco Packet Tracer,” YouTube. Feb. 25, 2021. [YouTube Video]. Available: https://www.youtube.com/watch?v=13ksikxagQw
+‌
+‌
+
