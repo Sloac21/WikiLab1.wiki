@@ -440,5 +440,7 @@ A pesar de los desafíos y obstáculos que se presentaron a lo largo del proyect
 ***
 ## 7. Referencias
 
+[1] J. M. Aranda, "LA1 - Redes y Servicios IPv4_v2.0", 2023, Documento Laboratorio No. 1, Chía, Colombia.
 
+[2] J. M. Aranda, "Lecture#2", DHCPv4, NAT, ACL . Slides, Chía, Colombia, Content Library.
 
