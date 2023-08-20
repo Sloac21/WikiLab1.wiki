@@ -271,16 +271,24 @@ Para verificar que se configuró de manera correcta el protocolo se deberá util
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/1b8e236a435f440060937b7e79e31413f2a2a23e/Verificacion%20OSPF.png)
 > Imagen - Verificacion OSPF
 
-##### 3.3.8.1 Verificación NAT
+##### 3.3.8.2 Verificación NAT
 
 Para verificar que se configuró de manera correcta el protocolo se deberá utilizar el command line y por medio del comando  "show ip nat translations" para revisar las traducciones y cambios que han habido en la red
 
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/2b9c5bb18ebf0e6389af86935c7432997ab30c1a/Verificacion%20NAT.jpg)
 > Imagen - Verificacion NAT
 
+##### 3.3.8.1 Verificación Access List
 
-
+Para verificar que se configuró de manera correcta el protocolo se deberá conectar al Web Server desde 2 PCs diferentes, una Interna y una de tipo Guest para ver que en las que no tienen acceso, se mostrara Timeout y en las que si tienen acceso se podra visualizar la pagina web.
  
+![Imagen ]()
+> Imagen - Verificacion Access List ESP
+
+![Imagen ]()
+> Imagen - Verificacion ACCess List BOG
+
+
 
 ***
 ## 4. RESULTADOS Y ANÁLISIS
