@@ -318,7 +318,7 @@ La configuración implica asignar direcciones IP, máscaras de subred y puertos 
 
 Se activan los servicios HTTP en los servidores web y se añaden archivos para su visualización. El Multilayer Switch se configura creando Vlans, asignando direcciones IP e implementando puertos troncales. Se activa el enrutamiento IP y se conecta con el router para el enrutamiento de paquetes. Los Telefonos-IP se configuran en interfaces específicas de switches. Se opta por el protocolo OSPF para enrutamiento eficiente y se configura en routers, servidores y el Multilayer Switch.
 
-Además, se utiliza NAT, especialmente PAT, para traducir direcciones privadas a públicas. Se emplea un solo IP público para múltiples hosts. La configuración PAT se realiza en el command line, permitiendo el acceso de hosts a través de interfaces específicas.
+Además, se utiliza NAT, especialmente PAT, para traducir direcciones privadas a públicas. Se emplea un solo IP público (la IP de la interfaz del router) y distintos puertos para múltiples hosts. La configuración PAT se realiza en el command line, permitiendo el acceso de hosts a través de interfaces específicas. Finalmente, el uso de los ACL para controlar y denegar o permitir el acceso de los distintos dispositivos a el servidor web. Este servicio se configuro en la interfaz de entrada dentro de los routers de BOGOTA y MADRID.
 
 
 ### 4.3 Compare el flujo bidireccional de datos generado al acceder al Servido Web por el puerto 80 y 443 desde los PC1 y PC6 utilizando un navegador Web. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
