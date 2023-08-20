@@ -274,7 +274,7 @@ Para verificar que se configuró de manera correcta el protocolo se deberá util
 
 Para verificar que se configuró de manera correcta el protocolo se usa el comando "ping" desde una PC de ESP al servidor web y revisar la correcta ejecución del comando.
 
-![Imagen] (https://github.com/Sloac21/WikiLab1/blob/5bbe786b98ffe2de365c7940ea5893faa918bcb0/Verificacion%20OSPF%20Ping.png)
+![Imagen ](https://github.com/Sloac21/WikiLab1/blob/5bbe786b98ffe2de365c7940ea5893faa918bcb0/Verificacion%20OSPF%20Ping.png)
 > Imagen - Verificación OSPF Ping
 
 ##### 3.3.8.2 Verificación NAT
