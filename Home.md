@@ -273,7 +273,7 @@ Para verificar que se configuró de manera correcta el protocolo se deberá util
 
 ##### 3.3.8.3 Verificación Access List
 
-Para verificar que se configuró de manera correcta el protocolo se deberá conectar al Web Server desde 2 PCs diferentes, una Interna y una de tipo Guest para ver que en las que no tienen acceso, se mostrara Timeout y en las que si tienen acceso se podra visualizar la pagina web.
+Para verificar que se configuró de manera correcta el protocolo se deberá conectar al Web Server desde 2 PCs diferentes, una Interna y una de tipo Guest para ver que en las que no tienen acceso, se mostrara Timeout y en las que sí tienen acceso se podrá visualizar la página web.
  
 ![Imagen ](https://github.com/Sloac21/WikiLab1/blob/d4182c26453dddc9653de60fb2e75e1fc4023232/Verificacion%20AC%20ESP.png)
 > Imagen - Verificación Access List ESP PC 7-8
@@ -329,9 +329,9 @@ Para comprobar el flujo bidireccional de datos al acceder a la pagina web de amb
 ### 4.3.1 Flujo bidireccional PC1-Pagina WEB
 
 
-Al ser activada la herramienta de simulación e intentado ingresar al dominio se debera de poner play puediendo observar graficamente como el paquete de información se mueve a traves de la topologia, es en este momento donde se puede analizar el flujo bidireccional de los datos.
+Al ser activada la herramienta de simulación e intentando ingresar al dominio se deberá de poner play pudiendo observar gráficamente como el paquete de información se mueve a través de la topología, es en este momento donde se puede analizar el flujo bidireccional de los datos.
 
-En primer lugar se puede observar como el PC1 crea un DNS query y sera enviado a servidor DNS.
+En primer lugar, se puede observar como el PC1 crea un DNS query y será enviado a servidor DNS.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/FLujo%20bidireccional%20Pc1%201.png)
 > Imagen- flujo bidireccional pc1-pagina web
@@ -341,12 +341,12 @@ Este usa su default gateway(en este caso SW2) para mandar el query y dar comienz
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%202.png)
 > Imagen- flujo bidireccional pc1-pagina web
 
-El query se mueve a traves de los Sw para poder llegar al Sw que le dara la salida de la red Intranet a la cual pertenece.
+El query se mueve a través de los Sw para poder llegar al Sw que le dará la salida de la red Intranet a la cual pertenece.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%203.png)
 > Imagen- flujo bidireccional pc1-pagina web
 
-El query sale de la topologia y llega al Router_BOG donde se lee su informacion donde se saca su destino, el cual en este caso es el Sw de la "LAN de Servidores".
+El query sale de la topología y llega al Router_BOG donde se lee su información donde se saca su destino, el cual en este caso es el Sw de la "LAN de Servidores".
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%204.png)
 > Imagen- flujo bidireccional pc1-pagina web
@@ -361,7 +361,7 @@ El query llega al servidor DNS para acceder al dominio y manda una respuesta.
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%206.png)
 > Imagen- flujo bidireccional pc1-pagina web
 
-La respuesta se devuelve por el mismo camino el cual tomo el query para llegar al servidor.
+La respuesta se devuelve por el mismo camino, el cual tomo el query para llegar al servidor.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc1-Pagina%20web%207.png)
 > Imagen- flujo bidireccional pc1-pagina web
@@ -373,7 +373,7 @@ La respuesta llega al PC1 y se le da acceso al HTML.
 
 ### 4.3.2 Flujo bidireccional PC6-Pagina WEB
 
-Al ser activada la herramienta de simulación e intentado ingresar al dominio se debera de poner play puediendo observar graficamente como el paquete de información se mueve a traves de la topologia, es en este momento donde se puede analizar el flujo bidireccional de los datos.
+Al ser activada la herramienta de simulación e intentando ingresar al dominio se deberá de poner play puediendo observar gráficamente como el paquete de información se mueve a través de la topología, es en este momento donde se puede analizar el flujo bidireccional de los datos.
 
 
 Se crea un query en el Pc6 para acceder al servidor DNS.
@@ -381,17 +381,17 @@ Se crea un query en el Pc6 para acceder al servidor DNS.
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%201.png)
 > Imagen- flujo bidireccional pc6-pagina web
 
-El query a traves del Sw6 llega al multilayer switch para salir de la intranet.
+El query a través del Sw6 llega al multilayer switch para salir de la intranet.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%202.png)
 > Imagen- flujo bidireccional pc6-pagina web
 
-El query sale de la intranet y llega al Router2_ESP el cual cambiara la Ip del PC6 de privada a publica y le dara paso al internet.
+El query sale de la intranet y llega al Router2_ESP el cual cambiara la Ip del PC6 de privada a pública y le dará paso al internet.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%203.png)
 > Imagen- flujo bidireccional pc6-pagina web
 
-El query se desplaza por el internet llegando al Router_Bogota que le dara paso a la red "LAN Servidores".
+El query se desplaza por el internet llegando al Router_Bogota que le dará paso a la red "LAN Servidores".
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%204.png)
 > Imagen- flujo bidireccional pc6-pagina web
@@ -401,7 +401,7 @@ El query llega al servidor DNS para acceder al dominio y manda una respuesta.
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%205.png)
 > Imagen- flujo bidireccional pc6-pagina web
 
-La respuesta se devuelve por el mismo camino el cual tomo el query para llegar al servidor.
+La respuesta se devuelve por el mismo camino, el cual tomo el query para llegar al servidor.
 
 ![Imagen](https://github.com/Sloac21/WikiLab1/blob/1092386c8b720ca04b933276376925461c65c0ad/Flujo%20bidireccional%20Pc6-Pagina%20web%206.png)
 > Imagen- flujo bidireccional pc6-pagina web
